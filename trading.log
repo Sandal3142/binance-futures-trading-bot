@@ -1,0 +1,2 @@
+2026-02-02 00:59:09,239 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-02 00:59:09,729 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
